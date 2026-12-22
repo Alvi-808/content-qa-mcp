@@ -26,6 +26,15 @@
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
-    "zod": "^3.24.0"
+    "zod": "^4.6.7"
+  },
+  "files": [
+    "src",
+    "samples"
+  ],
+  "author": "Muhammad Alvi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alvi-808/content-qa-mcp.git"
   }
 }
