@@ -46,6 +46,13 @@ Register (Claude Code CLI):
 claude mcp add content-qa -- node /absolute/path/to/content-qa-mcp/src/server.js
 ```
 
+Or install it from npm instead of cloning. The second command finds the installed file for you:
+
+```bash
+npm install -g content-qa-mcp
+claude mcp add content-qa -- node "$(npm root -g)/content-qa-mcp/src/server.js"
+```
+
 Verified working:
 
 ```
